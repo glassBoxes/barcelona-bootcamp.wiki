@@ -1,6 +1,14 @@
 ### Issues on R
 - bootcamp directory in another directory than the working directory (Deloitte guys)
 
+
+### Mistakes
+
+- xlab instead of main
+- F.points = F in pdf > no points in density plot showing...
+- xyplot showing boxplot instead of scatterplot
+
+
 ### Rstudio bug
 - boxplot works in R (64 and 32 bit) but not in Rstudio...
 Solution: reboot computer? Reinstall Rstudio?
@@ -12,3 +20,4 @@ Solution: reboot computer? Reinstall Rstudio?
 - Question (Eran): How are outliers calculated in boxplots?
 Answer: 1.5 x IQR
 - Amar: why not deep learning (neural networks...)?
+- Sergio: Why look at scatterplots and not numbers?
