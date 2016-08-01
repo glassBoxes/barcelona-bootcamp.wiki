@@ -21,3 +21,6 @@ Solution: reboot computer? Reinstall Rstudio?
 Answer: 1.5 x IQR
 - Amar: why not deep learning (neural networks...)?
 - Sergio: Why look at scatterplots and not numbers?
+- How to remove objects from the workspace in Rstudio? 
+Answer: rm(object)
+- Question about aes(color=) parameters > better recognized when defining the ggplot...
