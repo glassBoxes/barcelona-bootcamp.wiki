@@ -10,4 +10,5 @@ Solution: reboot computer? Reinstall Rstudio?
 - Not given access to the Github repository in time > make sure that they do it before the training
 
 - Question (Eran): How are outliers calculated in boxplots?
-- Answer: 1.5 x IQR
+Answer: 1.5 x IQR
+- Amar: why not deep learning (neural networks...)?
