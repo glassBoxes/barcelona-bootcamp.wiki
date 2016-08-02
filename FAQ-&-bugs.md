@@ -26,3 +26,4 @@ Answer: rm(object)
 - Question about aes(color=) parameters > better recognized when defining the ggplot...tomorrow 
 - Cleaning after splitting data (Pablo)
 - Order in decision tree / branches...
+- Steven: Is bagging similar to cross validation? No you do cross validation on top of cross validation
