@@ -7,6 +7,7 @@
 - xlab instead of main
 - F.points = F in pdf > no points in density plot showing...
 - xyplot showing boxplot instead of scatterplot
+- naming/case in package names to be installed
 
 
 ### Rstudio bug
