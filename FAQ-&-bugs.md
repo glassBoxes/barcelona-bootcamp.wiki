@@ -23,4 +23,6 @@ Answer: 1.5 x IQR
 - Sergio: Why look at scatterplots and not numbers?
 - How to remove objects from the workspace in Rstudio? 
 Answer: rm(object)
-- Question about aes(color=) parameters > better recognized when defining the ggplot...
+- Question about aes(color=) parameters > better recognized when defining the ggplot...tomorrow 
+- Cleaning after splitting data (Pablo)
+- 
