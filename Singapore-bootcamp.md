@@ -2,7 +2,7 @@
 - (Pakistani guy): Can you predict the past?
 Answer : learn from past / get patterns...
 
-- Abdulla: How long do we get access to the learning portal > indefinitely!
+- Supriya: How long do we get access to the learning portal > indefinitely!
 
 Changes required:
 - change curriculum size?
